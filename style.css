@@ -1,20 +1,21 @@
-:root{
-   font-family: "Alice", serif;
+:root {
+  font-family: "Alice", serif;
 }
 
-body{
-  background-image: url(./assets/bg.jpg.jpg);
- background-size: cover;
+body {
+  background-image: url(./assets/bg.jpg);
+  background-size: cover;
 }
-#page{
+
+#page {
   box-sizing: border-box;
-  width: 800;
+  width: 800px;
   padding: 24px;
   background-color: #F0E8C2;
   border-radius: 24px;
   margin: 48px auto;
 }
 
-img{
+img {
   border-radius: 16px;
 }
