@@ -1,3 +1,7 @@
+body{
+  background-image: url(./assets/bg.jpg.jpg);
+}
+
 img{
   border-radius: 16px;
 }
