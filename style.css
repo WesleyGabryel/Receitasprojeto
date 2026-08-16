@@ -1,3 +1,7 @@
+:root{
+   font-family: "Alice", serif;
+}
+
 body{
   background-image: url(./assets/bg.jpg.jpg);
  background-size: cover;
