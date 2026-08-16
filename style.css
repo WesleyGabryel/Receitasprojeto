@@ -25,6 +25,10 @@ img {
   border-radius: 16px;
 }
 
+main {
+  padding: 24px;
+}
+
 h1 {
   line-height: 140%;
   font-size: 40px;
