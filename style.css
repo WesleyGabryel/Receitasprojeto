@@ -2,6 +2,9 @@ body{
   background-image: url(./assets/bg.jpg.jpg);
  background-size: cover;
 }
+#page{
+  
+}
 
 img{
   border-radius: 16px;
