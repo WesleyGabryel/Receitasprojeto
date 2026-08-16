@@ -29,6 +29,10 @@ main {
   padding: 24px;
 }
 
+#about p + p {
+
+}
+
 h1 {
   line-height: 140%;
   font-size: 40px;
