@@ -3,6 +3,7 @@ body{
  background-size: cover;
 }
 #page{
+  box-sizing: border-box;
   width: 800;
   padding: 24px;
   background-color: #F0E8C2;
