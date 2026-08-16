@@ -1,3 +1,7 @@
+*{
+  margin: 0;
+  padding: 0;
+}
 :root {
   font-family: "Alice", serif;
   color: #573a37;
