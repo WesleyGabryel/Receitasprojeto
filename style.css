@@ -3,7 +3,9 @@ body{
  background-size: cover;
 }
 #page{
-  
+  width: 800;
+  padding: 24px;
+  background-color: #F0E8C2;
 }
 
 img{
