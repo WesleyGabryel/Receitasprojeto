@@ -1,0 +1,17 @@
+name: Verificações do projeto
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Testar referências HTML, sintaxe JavaScript e JSON
+        run: python3 tools/verify_project.py

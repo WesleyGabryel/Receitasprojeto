@@ -1,47 +1,37 @@
-# 🧁 Página de Receita - Cupcake de Café com Chantilly
+<p align="center"><img src="./docs/banner.svg" width="100%" alt="Cupcake de Café — Página estática de uma receita de cupcake de café com chantilly, desenvolvida na trilha de aprendizagem da Rocketseat."></p>
 
-> Um projeto web simples, elegante e responsivo que exibe a receita de um delicioso cupcake de café. Desenvolvido durante a trilha de aprendizado da **Rocketseat**.
+# Cupcake de Café
 
----
+Página estática de uma receita de cupcake de café com chantilly, desenvolvida na trilha de aprendizagem da Rocketseat.
 
-## 📷 Demonstração do Projeto
+[![Verificações](https://github.com/WesleyGabryel/Receitasprojeto/actions/workflows/checks.yml/badge.svg)](https://github.com/WesleyGabryel/Receitasprojeto/actions/workflows/checks.yml)
 
-<div align="center">
+**Tecnologias:** HTML5, CSS3
 
-| Preview da Página |
-| :---: |
-| ![Preview do Projeto](./assets/main-image.jpg) |
+## Começar
 
-</div>
+Na raiz, execute:
 
----
+```bash
+python3 -m http.server 8080
+```
 
-## 🚀 Sobre o Projeto
+Abra [http://localhost:8080](http://localhost:8080). Para testar recursos que precisam de HTTPS, use a publicação HTTPS ou localhost.
 
-Este projeto consiste em uma landing page estática para a apresentação de uma receita culinária. A interface foi projetada com foco em boa legibilidade, hierarquia visual clara e um design aconchegante inspirado no tema de café e confeitaria.
+## O que explorar
 
-### ✨ Destaques
-- **Tipografia Personalizada:** Uso da fonte *Alice* via Google Fonts.
-- **Layout Centralizado:** Organização em *card* principal com bordas arredondadas e sombras suaves.
-- **Hierarquia Visual:** Estruturação clara entre título, sobre a receita, lista de ingredientes e modo de preparo.
+<p align="center"><img src="./assets/main-image.jpg" width="440" alt="Cupcake da receita"></p>
 
----
+- Tipografia Alice e hierarquia visual.
+- Card central com lista de ingredientes e modo de preparo.
+- `assets/`: imagem principal, fundo e coração do rodapé.
 
-## 🛠️ Tecnologias Utilizadas
+## Créditos e contexto
 
-Este projeto foi construído com as seguintes tecnologias:
+Exercício da trilha Rocketseat; preserva os créditos já documentados.
 
-- ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) **HTML5:** Estruturação semântica da receita.
-- ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) **CSS3:** Estilização, regras de layout e variáveis.
+## Qualidade
 
----
+O workflow de [verificações](https://github.com/WesleyGabryel/Receitasprojeto/actions/workflows/checks.yml) acompanha mudanças no repositório. As verificações automatizadas não equivalem a testes completos de uso.
 
-## 📂 Estrutura de Arquivos
-
-```text
-├── assets/
-│   ├── bg.jpg.jpg           # Imagem de fundo da página
-│   ├── main-image.jpg       # Imagem principal do cupcake
-│   └── ph_heart-fill.svg    # Ícone de coração do rodapé
-├── index.html               # Estrutura HTML da receita
-└── style.css                # Estilização CSS da página
+[Inspecionar o código e histórico](https://github.com/WesleyGabryel/Receitasprojeto/commits/main) · [Relatar um problema](https://github.com/WesleyGabryel/Receitasprojeto/issues)

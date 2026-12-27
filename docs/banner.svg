@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 200" role="img" aria-label="Cupcake de Café"><title>Cupcake de Café</title>
+<rect x="1" y="1" width="918" height="198" rx="21" fill="#121c1e" stroke="#3a5145" stroke-width="2"/>
+<path d="M720 20h172v160H720z" fill="#172723" opacity=".75"/>
+<g stroke="#e5a98e" fill="none" opacity=".23"><path d="M665 24v152M650 28h242"/><path d="M707 24v152M650 64h242"/><path d="M749 24v152M650 100h242"/><path d="M791 24v152M650 136h242"/><path d="M833 24v152M650 172h242"/></g>
+<text x="37" y="48" font-family="monospace" font-size="17" fill="#e5a98e">WESLEY · RECEITASPROJETO</text>
+<text x="36" y="106" font-family="system-ui,sans-serif" font-size="46" font-weight="700" fill="#e8f1e8">Cupcake de Café</text>
+<text x="37" y="143" font-family="system-ui,sans-serif" font-size="19" fill="#a4b9ac">Receita · HTML e CSS</text>
+<path d="M37 166h160" stroke="#e5a98e" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(760 56)"><rect width="105" height="86" rx="13" fill="#0c1315" stroke="#e5a98e" stroke-width="2"/><path d="M23 29l13 13-13 13M47 58h31" stroke="#e5a98e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="86" cy="17" r="4" fill="#e5a98e"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite"/></circle></g></svg>
